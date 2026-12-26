@@ -1,0 +1,19 @@
+[project]
+name = "firstmodelmetrics"
+version = "0.1.0"
+description = "Train a model, run inference, fine-tune it, and measure how inference changes"
+authors = [
+    { name = "Ashwin Ramani", email = "ashwinramanipsg@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "peft>=0.22.0",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.27.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
